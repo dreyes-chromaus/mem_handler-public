@@ -52,6 +52,7 @@ class memory:
                 while datetime.now() - start_time < timedelta(minutes=1):
                     print(self.cobra_tcp.status1())
                 self.cobra_tcp.power(0) # Power off Compressor
+                self.som.os_reboot()    # Reboot SOM
 
 
 #test here
